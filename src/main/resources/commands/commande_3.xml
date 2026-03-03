@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE commande SYSTEM "../dtd/commande.dtd">
+<commande>
+    <client>
+        <nom-client>Martin</nom-client >
+        <email>martin@gmail.com</email>
+        <ville>Caen</ville>
+    </client>
+    <date>25-10-2024</date>
+    <produits>
+        <produit>
+            <nom>Machine à laver</nom>
+            <prix>300</prix>
+            <quantité>3</quantité>
+        </produit>
+    </produits>
+</commande>

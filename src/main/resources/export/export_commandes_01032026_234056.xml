@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<commandes>
+  <commande id="C20" nb-produit="1">
+    <client>
+      <nom-client>Martin</nom-client>
+      <email>martin@gmail.com</email>
+      <ville>Caen</ville>
+    </client>
+    <date>2024-10-25</date>
+    <produits>
+      <produit>
+        <nom>Machine à laver</nom>
+        <prix>300.0</prix>
+        <quantité>3</quantité>
+      </produit>
+    </produits>
+  </commande>
+  <commande id="C21" nb-produit="3">
+    <client>
+      <nom-client>Durand</nom-client>
+      <email>durand@gmail.com</email>
+      <ville>Paris</ville>
+    </client>
+    <date>2022-05-25</date>
+    <produits>
+      <produit>
+        <nom>Clavier</nom>
+        <prix>20.0</prix>
+        <quantité>3</quantité>
+      </produit>
+      <produit>
+        <nom>Souris</nom>
+        <prix>10.0</prix>
+        <quantité>4</quantité>
+      </produit>
+      <produit>
+        <nom>Écran</nom>
+        <prix>100.0</prix>
+        <quantité>1</quantité>
+      </produit>
+    </produits>
+  </commande>
+  <commande id="C22" nb-produit="2">
+    <client>
+      <nom-client>Dupont</nom-client>
+      <email>dupont@gmail.com</email>
+      <ville>Lyon</ville>
+    </client>
+    <date>2023-07-25</date>
+    <produits>
+      <produit>
+        <nom>Télévision</nom>
+        <prix>200.0</prix>
+        <quantité>3</quantité>
+      </produit>
+      <produit>
+        <nom>Frigo</nom>
+        <prix>200.0</prix>
+        <quantité>1</quantité>
+      </produit>
+    </produits>
+  </commande>
+</commandes>
